@@ -1,5 +1,8 @@
 import "./globals.css";
-import { LanguageProvider } from "@/context/LanguageContext"; // <-- Importación
+import { Analytics } from '@vercel/analytics/react';
+import { LanguageProvider } from "@/context/LanguageContext"; 
+
+
 export const metadata = {
   title: "0xSebs | Systems Engineer & Pentester",
   description: "Portafolio interactivo de Jonathan Sebastian Pastas - 0xSebsDev. Ingeniería de sistemas y ciberseguridad.",
@@ -16,9 +19,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="es">
       <body>
-        <LanguageProvider> {/* <-- Envolver aquí */}
+        <LanguageProvider> 
           {children}
         </LanguageProvider>
+
+        <Analytics />
       </body>
     </html>
   );
