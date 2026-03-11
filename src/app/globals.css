@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 1. Fondo base de la página */
+body {
+  /* Usamos un azul muy oscuro como base por si falla el degradado */
+  background-color: #020617; /* color slate-950 */
+  color: #e2e8f0; /* Color de texto base suave */
+}
+
+/* 2. Personalización del Scrollbar (Barra de desplazamiento) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* El "carril" de fondo de la barra */
+::-webkit-scrollbar-track {
+  background: #172554; /* Un azul muy oscuro (blue-950) */
+  border-radius: 4px;
+}
+
+/* El "pulgar" o parte que se mueve */
+::-webkit-scrollbar-thumb {
+  background: #7f1d1d; /* Rojo oscuro (red-900) */
+  border-radius: 4px;
+}
+
+/* El "pulgar" al pasar el mouse */
+::-webkit-scrollbar-thumb:hover {
+  background: #dc2626; /* Rojo brillante (red-600) */
+}
+
+@layer utilities {
+  /* Animación para la VISTA DE PERFIL */
+  .animate-profile-enter {
+    animation: profileEnter 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  }
+
+  /* Animación para la VISTA DE TERMINAL */
+  .animate-terminal-enter {
+    animation: terminalEnter 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  }
+  
+  /* Animación para el CONTENEDOR PRINCIPAL (después del Boot) */
+  .animate-fade-in {
+    animation: fadeIn 1s ease-out forwards;
+  }
+}
+
+/* --- KEYFRAMES (La magia) --- */
+@keyframes profileEnter {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+    filter: blur(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes terminalEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
