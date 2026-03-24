@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 0xSebs OS - Interactive Engineering Portfolio
 
-## Getting Started
 
-First, run the development server:
+> **Status:** 🟢 Producción | Sistema de Portafolio Interactivo Desplegado.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Este repositorio contiene el código fuente de mi portafolio profesional, diseñado bajo una estética de terminal de comandos de bajo nivel. El objetivo del proyecto es demostrar habilidades avanzadas en **Ingeniería de Sistemas**, **Desarrollo Web Moderno** y **Ciberseguridad Ofensiva**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🛠️ Stack Tecnológico y Arquitectura
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+El sistema ha sido construido priorizando el rendimiento, la escalabilidad y la experiencia de usuario (UX) técnica:
 
-## Learn More
+* **Core:** [Next.js 15](https://nextjs.org/) (App Router) para una gestión eficiente de rutas y componentes.
+* **Interfaz:** [Tailwind CSS](https://tailwindcss.com/) con efectos de *Glassmorphism* y animaciones personalizadas para una estética de terminal realista.
+* **Gestión de Estado:** [React Context API](https://react.dev/reference/react/useContext) para el manejo global de la internacionalización.
+* **Monitoreo:** [Vercel Analytics](https://vercel.com/analytics) para métricas de tráfico respetando la privacidad del usuario (Privacy-focused).
+* **Infraestructura:** Flujo de CI/CD automatizado mediante integración nativa entre **GitHub** y **Vercel**.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔒 Detalles de Implementación Técnica
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+### 1. Custom Command Parser (Terminal Logic)
+Desarrollo de un motor de procesamiento de strings que actúa como un "Shell" simulado. Gestiona un historial de comandos, validación de inputs y ejecución de funciones asíncronas para la simulación de herramientas de reconocimiento y despliegue de información profesional.
 
-## Deploy on Vercel
+### 2. Arquitectura Internacionalizada (i18n)
+Implementación de un sistema de diccionarios centralizados que permite el cambio de contexto idiomático (ES/EN) en tiempo real. Este sistema garantiza que tanto la interfaz visual como las respuestas de la terminal mantengan la coherencia lingüística en todo momento.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 3. Simulación de Hardware (Dynamic Hooks)
+Uso de `Custom Hooks` para emular el monitoreo de recursos del sistema (CPU, RAM, Uptime). Esta capa lógica proporciona dinamismo a la interfaz, simulando una sesión activa de un sistema operativo real.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+### 4. Integración de Ciberseguridad
+* **TryHackMe API:** Conexión dinámica para la visualización de progreso y certificaciones en tiempo real.
+* **Pentesting Environment:** Estética y flujo de trabajo inspirados en entornos de auditoría de seguridad (Red Team).
+
+Este repositorio se expone con fines puramente demostrativos de capacidades técnicas. Toda la información profesional contenida ha sido debidamente filtrada para su exposición pública. Queda prohibido el uso de la identidad gráfica o el contenido personal para fines distintos a la evaluación profesional del autor.
+
+Desarrollado con rigor técnico por 0xSebs
