@@ -49,7 +49,7 @@ export default function Navbar({ sysStats }) {
             </a>
             
             <a 
-              href="https://tryhackme.com/p/jtsebs?tab=completed-rooms" 
+              href="https://tryhackme.com/p/0xSebs" 
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-3 py-1 bg-red-950/20 border border-red-900/50 rounded-full group hover:border-red-500 transition-all duration-300 shadow-[0_0_10px_rgba(153,27,27,0.1)] hover:shadow-[0_0_15px_rgba(220,38,38,0.2)]"

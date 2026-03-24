@@ -19,6 +19,8 @@ export const dictionaries = {
       cv: "CV.PDF",
       exit: "SALIR",
       thmStats: "Estadísticas THM en vivo",
+      thmViewProfile: "Ver Perfil de TryHackMe",
+      thmDirectNote: "(Consulta mi rango y actividad en tiempo real directamente en la plataforma)",
     },
     terminal: {
       bootLog2: "Cargando módulos de identidad y scripts de reconocimiento...",
@@ -116,7 +118,7 @@ export const dictionaries = {
         "📧 Email:  jonathanpastas@hotmail.com",
         "🐙 GitHub: https://github.com/jonathanpastas",
         "💼 LinkedIn: https://www.linkedin.com/in/jonathan-sebastian-pastas-49837913b/",
-        "🚩 TryHackMe: https://tryhackme.com/p/jtsebs"
+        "🚩 TryHackMe: https://tryhackme.com/p/0xSebs"
       ],
         nmapLines: [
         "Starting Nmap 7.92 ( https://nmap.org )",
@@ -152,6 +154,8 @@ export const dictionaries = {
       cv: "RESUME.PDF",
       exit: "EXIT",
       thmStats: "Live THM Stats",
+      thmViewProfile: "View TryHackMe Profile",
+      thmDirectNote: "(Check my real-time rank and activity directly on the platform)",
     },
     terminal: {
       bootLog2: "Loading identity modules and recon scripts...",
@@ -161,7 +165,7 @@ export const dictionaries = {
         "  > whoami    :: Identity and role",
         "  > education :: Studies and Certifications",
         "  > projects  :: Project portfolios",
-         " > thm       :: TryHackMe Profile Information",
+        "  > thm       :: TryHackMe Profile Information",
         "  > writeups  :: Articles and CTF resolutions",
         "  > contact   :: Contact Channels",
         "  > clear     :: Clear Terminal"
@@ -248,7 +252,7 @@ export const dictionaries = {
         "📧 Email:  jonathanpastas@hotmail.com",
         "🐙 GitHub: https://github.com/jonathanpastas",
         "💼 LinkedIn: https://www.linkedin.com/in/jonathan-sebastian-pastas-49837913b/",
-        "🚩 TryHackMe: https://tryhackme.com/p/jtsebs"
+        "🚩 TryHackMe: https://tryhackme.com/p/0xSebs"
       ],
       nmapLines: [
         "Starting Nmap 7.92 ( https://nmap.org )",

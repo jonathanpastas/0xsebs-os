@@ -17,16 +17,14 @@ export default function Home() {
   const { language } = useLanguage();
   const CONFIG = {
     CV_LINK: language === 'es' 
-    ? "https://drive.google.com/file/d/1D-U-T9kA_AFKcUx23AoNXu1R8why-Df-/view?usp=sharing" 
-    : "https://drive.google.com/file/d/1HhPX6MelDqFb7aCSaXo9ROy4Xkljllzm/view?usp=sharing",
+    ? "https://drive.google.com/file/d/1L9suIUpsmr0620hA7Q6zZDNlMli7bOqe/view?usp=sharing" 
+    : "https://drive.google.com/file/d/1rq2fzdSkTesTifjmK2GyBsG5A1wz88MI/view?usp=sharing",
     PROFILE_IMG: "/img/prof.jpg"
   };
 
-  // 1. Extraemos el idioma actual
-  //const { language } = useLanguage();
+
   const tTerm = dictionaries[language].terminal;
 
-  // 2. Construimos los comandos dinámicamente según el idioma
   const comandos = {
     help: { lines: tTerm.helpLines },
     hashdump: { 
@@ -71,7 +69,7 @@ export default function Home() {
         : ["Access denied: User is not in the sudoers file. This incident will be reported."]
     },
 
-    // El "Easter Egg" oculto (no lo pongas en el comando help)
+ 
     exploit: {
       color: "text-yellow-500",
       lines: tTerm.secretLines
@@ -80,18 +78,19 @@ export default function Home() {
     color: "text-red-500",
     lines: language === 'es' 
       ? [
-          "CONSULTANDO EN  TRYHACKME...",
-          "Usuario: jtsebs",
-          "Rango: [Top 5% - 103451] ",
-          "Insignias: Blue,Mr.Robot,Networking Nerd,Webbed,World Wide Web,etc.",
-          "Perfil: https://tryhackme.com/p/jtsebs"
+          "[OK] Información Registrada por TryHackMe",
+          "> Usuario: 0xSebs",
+          "> Rango: [Top 4%] ",
+          "> Insignias: Blue,Mr.Robot,Networking Nerd,Webbed,World Wide Web,etc.",
+          "> Perfil: https://tryhackme.com/p/0xSebs",
+          
         ]
       : [
-          "QUERYING TRYHACKME ...",
-          "User: jtsebs",
-          "Rank: [Top 5% - 103451]",
-          "Badges: Blue,Mr.Robot,Networking Nerd,Webbed,World Wide Web,etc.",
-          "Profile: https://tryhackme.com/p/jtsebs"
+          "[OK] Information recorded by TryHackMe",
+          "> User: 0xSebs",
+          "> Rank: [Top 4%]",
+          "> Badges: Blue,Mr.Robot,Networking Nerd,Webbed,World Wide Web,etc.",
+          "> Profile: https://tryhackme.com/p/0xSebs"
         ]
   }
   };

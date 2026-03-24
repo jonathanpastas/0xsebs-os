@@ -47,21 +47,52 @@ export default function ProfileView({ onEnterTerminal, imageUrl }) {
           </p>
 
          
-          <div className="flex flex-col items-center md:items-start space-y-2 border-l-2 border-red-900/50 pl-4 pt-2">
-            <div className="flex items-center gap-2">
-              <Target size={16} className="text-red-500" />
-             <span className="text-xs font-bold text-red-400 tracking-widest uppercase">{t.thmStats}</span>
+      
+        <div className="mt-8 pt-6 border-t border-slate-800/50">
+            <div className="flex items-center gap-2 mb-4">
+              <Target size={16} className="text-red-500 animate-pulse" />
+              <h3 className="text-xs font-bold text-red-400 tracking-widest uppercase">
+            
+                {t.thmStats}
+              </h3>
             </div>
-            <a 
-              href="https://tryhackme.com/p/jtsebs" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="block hover:scale-105 transition-transform duration-300 hover:shadow-[0_0_15px_rgba(220,38,38,0.2)] rounded"
-            >
-              <img src="https://tryhackme-badges.s3.amazonaws.com/jtsebs.png" alt="Your Image Badge" />
-            </a>
+            
+            <div className="flex flex-col items-center md:items-start space-y-3">
+            
+              <p className="text-gray-500 text-xs italic border-l-2 border-red-900/30 pl-3">
+            
+                {t.thmDirectNote}
+              </p>
+
+           
+              <a 
+                href="https://tryhackme.com/p/0xSebs" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center gap-3 px-6 py-3 bg-red-950/20 hover:bg-red-950/40 border border-red-900 hover:border-red-500 text-red-300 rounded-lg transition-all duration-300 hover:shadow-[0_0_25px_rgba(185,28,28,0.3)] transform hover:-translate-y-0.5"
+              >
+                <span className="absolute inset-0 rounded-lg bg-red-600 opacity-0 group-hover:opacity-10 blur-xl transition-opacity"></span>
+                
+                <Target size={20} className="text-red-500 group-hover:scale-110 transition-transform" />
+                
+                <span className="font-bold tracking-wide text-sm md:text-base">
+              
+                  {t.thmViewProfile}
+                </span>
+                
+          
+                <svg 
+                  className="w-4 h-4 text-red-600 group-hover:translate-x-1 transition-transform" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
           </div>
-         
+
           
           <div className="pt-4 flex justify-center md:justify-start">
            
