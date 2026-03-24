@@ -31,8 +31,7 @@ Implementación de un sistema de diccionarios centralizados que permite el cambi
 Uso de `Custom Hooks` para emular el monitoreo de recursos del sistema (CPU, RAM, Uptime). Esta capa lógica proporciona dinamismo a la interfaz, simulando una sesión activa de un sistema operativo real.
 
 ### 4. Integración de Ciberseguridad
-* **TryHackMe API:** Conexión dinámica para la visualización de progreso y certificaciones en tiempo real.
-* **Pentesting Environment:** Estética y flujo de trabajo inspirados en entornos de auditoría de seguridad (Red Team).
+* **Pentesting Environment:** Estética y flujo de trabajo inspirados en entornos de auditoría de seguridad.
 
 Este repositorio se expone con fines puramente demostrativos de capacidades técnicas. Toda la información profesional contenida ha sido debidamente filtrada para su exposición pública. Queda prohibido el uso de la identidad gráfica o el contenido personal para fines distintos a la evaluación profesional del autor.
 
